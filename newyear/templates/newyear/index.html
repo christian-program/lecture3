@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'newyear/style.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    {% if now %}
+        <H1>It's newyear </H1>
+    {% else %}
+        <H1>No </H1>
+    {% endif %}
+</body>
+</html>
